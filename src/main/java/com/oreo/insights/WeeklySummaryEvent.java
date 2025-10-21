@@ -1,4 +1,4 @@
-package com.tuapp.insights;
+package com.oreo.insights;
 
 public class WeeklySummaryEvent {
     private final String summary;

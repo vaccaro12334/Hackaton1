@@ -1,4 +1,4 @@
-package com.tuapp.insights;
+package com.oreo.insights;
 
 import org.junit.jupiter.api.Test;
 import org.mockito.ArgumentCaptor;
